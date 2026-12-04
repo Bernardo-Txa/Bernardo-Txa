@@ -1,6 +1,6 @@
 {
   "username": "Bernardo-Txa",
-  "fetched_at": "2026-12-03T07:20:04Z",
+  "fetched_at": "2026-12-04T14:51:22Z",
   "source": "https://github.com/users/Bernardo-Txa/contributions",
   "days": [
     {
@@ -1845,6 +1845,11 @@
     },
     {
       "date": "2026-12-03",
+      "count": 0,
+      "level": 1
+    },
+    {
+      "date": "2026-12-04",
       "count": 0,
       "level": 0
     }
